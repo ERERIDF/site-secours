@@ -517,4 +517,8 @@ html.anim :is(.agenda-court>li,.agenda>li).vu{opacity:1;transform:none}
 .corps ol.epg-l{counter-reset:pl}.corps ol.epg-l li{counter-increment:pl}.corps ol.epg-l li::before{content:counter(pl);font-weight:700}
 .liens-li{display:grid;margin:10px 0 6px}.corps li .liens-li a.lien-c{margin:0}
 .fiches .res-btns{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.fiches .res-btns .epg-b{margin:0;padding:7px 14px;font-size:13px}
+.dates-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.date-c{display:flex;flex-direction:column;gap:3px;padding:14px 16px;background:#fff;border:1px solid #f0dce8;border-left:4px solid #c8286e;border-radius:8px}
+.date-d{font:700 14px/1.3 var(--titre);color:#7a0970}.date-l{font-weight:700;font-size:13.5px;color:#3d3d3d}.date-n{font-size:13px;color:#666}
+.date-k{font:700 11.5px/1.3 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:#c8286e}
 /* /HABILLAGE */
