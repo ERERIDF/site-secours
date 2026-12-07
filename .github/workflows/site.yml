@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Outils
-        run: pip install pillow
+        run: pip install pillow numpy pymupdf
       - name: Construction du site
         run: |
           python3 contenu.py
