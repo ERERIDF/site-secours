@@ -1,0 +1,10 @@
+<article class="une">
+    <div>
+      <a class="tag" href="actualites">Actu</a>
+      <p class="date"><b>Publié le :</b> 13-06-2026</p>
+      <h3>Revue française d'éthique appliquée : parution du n°17 "La fin des métiers ?"</h3>
+      <p>Le 17ème numéro de la Revue française d'éthique appliquée vient de paraître. Intitulé « La fin des métiers ? », il interroge ce que les transformations contemporaines du travail font aux métiers, mais aussi à celles et ceux qui les exercent : à leurs pratiques, à leurs responsabilités et aux manières d'être et de faire.</p>
+      <a class="btn" href="actualites/revue-francaise-dethique-appliquee-parution-du-ndeg17-la-fin-des-metiers">Lire la suite →</a>
+    </div>
+    <a class="une-img" href="actualites/revue-francaise-dethique-appliquee-parution-du-ndeg17-la-fin-des-metiers" tabindex="-1" aria-hidden="true"><img class="visuel" src="assets/img/rfea-17.jpg" alt="Revue française d'éthique appliquée n°17 : La fin des métiers ?" width="800" height="320" loading="lazy"></a>
+  </article>

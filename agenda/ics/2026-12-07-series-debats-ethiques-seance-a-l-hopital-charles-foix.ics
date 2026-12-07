@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Espace ethique Ile-de-France//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-07-series-debats-ethiques-seance-a-l-hopital-charles-foix@espac
+ e-ethique.org
+DTSTAMP:20261207T101133Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Séries-débats éthiques : séance à l'hôpital Charles Foix
+LOCATION:Hôpital Charles Foix
+DESCRIPTION:Série-débat - Espace éthique Île-de-France. https://www.esp
+ ace-ethique.org/actualites/les-series-debats
+URL:https://www.espace-ethique.org/actualites/les-series-debats
+END:VEVENT
+END:VCALENDAR

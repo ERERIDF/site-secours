@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Espace ethique Ile-de-France//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-06-10-les-journees-du-reseau-des-structures-ethiques-ex-ecole-d-et
+ @espace-ethique.org
+DTSTAMP:20261207T101133Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270612
+SUMMARY:Les journées du réseau des structures éthiques (ex « École d'
+ été »)
+LOCATION:à l'Espace éthique Île-de-France
+DESCRIPTION:Journées du réseau - Espace éthique Île-de-France. https://
+ www.espace-ethique.org/actualites/les-ateliers-du-reseau-des-structures-et
+ hiques-20262027
+URL:https://www.espace-ethique.org/actualites/les-ateliers-du-reseau-des-st
+ ructures-ethiques-20262027
+END:VEVENT
+END:VCALENDAR

@@ -8,6 +8,12 @@
     // Agenda : on retire les rendez-vous passés (date du jour du visiteur)
     var auj = new Date(); var iso = auj.getFullYear() + '-' + String(auj.getMonth() + 1).padStart(2, '0') + '-' + String(auj.getDate()).padStart(2, '0');
     document.querySelectorAll('.rdv[data-fin]').forEach(function (li) { if (li.getAttribute('data-fin') < iso) li.remove(); });
+    // Ateliers et séances datés : passés automatiquement en « passé » le lendemain de leur date
+    document.querySelectorAll('.eep-c[data-date]').forEach(function (c) {
+      var l = c.querySelector('a'); if (!l || c.getAttribute('data-date') >= iso) return;
+      var x = document.createElement('span'); x.className = 'eep-x'; while (l.firstChild) x.appendChild(l.firstChild); c.replaceChild(x, l);
+    });
+    document.querySelectorAll('.date-c[data-date]').forEach(function (c) { if (c.getAttribute('data-date') < iso) c.classList.add('passe'); });
     document.querySelectorAll('.mois-agenda').forEach(function (m) { if (!m.querySelector('.rdv')) m.remove(); });
     var vide = document.getElementById('agenda-vide'); if (vide && !document.querySelector('.agenda .rdv')) vide.hidden = false;
     var bande = document.querySelector('.prochains'); if (bande && !bande.querySelector('.rdv')) bande.hidden = true;

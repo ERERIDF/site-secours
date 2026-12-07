@@ -1,0 +1,6 @@
+# Réglages du site
+# bascule : « non » tant que le site est en veille (pages non indexées par les moteurs de recherche).
+#           « oui » le jour où il remplace le site actuel sur www.espace-ethique.org.
+bascule: non
+# statistiques : code du compte GoatCounter (ex. espace-ethique). Vide = pas de mesure d'audience.
+statistiques:

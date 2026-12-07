@@ -1,0 +1,19 @@
+<!--{"paths":["404.html"],"title":"Page introuvable","onglet":"Version simplifiée"}-->
+<p>Cette page n'existe pas, ou ne fait pas partie de la version simplifiée du site, mise en place pendant sa refonte.</p>
+<p class="encadre" id="archive" hidden>Cette page existe peut-être dans l'archive de l'ancien site : <a id="lien-archive" href="https://web.archive.org/web/https://www.espace-ethique.org/" rel="noopener">consulter la version archivée de cette page</a> (Internet Archive).</p>
+<script>
+{
+  // sur l'adresse de test github.io, le premier segment est le nom du dépôt
+  const chemin = (location.hostname.endsWith('github.io') ? location.pathname.replace(/^\/[^/]+/, '') : location.pathname) + location.search;
+  if (chemin && chemin !== '/' && !chemin.startsWith('/404.html')) {
+    document.getElementById('lien-archive').href = 'https://web.archive.org/web/https://www.espace-ethique.org' + chemin;
+    document.getElementById('archive').hidden = false;
+  }
+}
+</script>
+<p>Vous pouvez aussi :</p>
+<ul>
+  <li>revenir à <a href="./">l'accueil</a> ;</li>
+  <li>consulter <a href="actualites/">les actualités</a>, <a href="formations/">les formations</a> ou <a href="ressources/">les dossiers thématiques</a> ;</li>
+  <li>nous écrire pour obtenir un document : <a href="mailto:contact@espace-ethique.org">contact@espace-ethique.org</a>.</li>
+</ul>

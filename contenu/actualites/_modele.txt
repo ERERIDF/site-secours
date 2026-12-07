@@ -1,0 +1,26 @@
+# MODÈLE : copier ce fichier, le renommer (ex. 2027-01-15-colloque.txt, sans espace ni accent) et le remplir.
+# Les fichiers dont le nom commence par _ sont ignorés.
+# type : Actualité de l'Espace éthique / Actualité du réseau IDF / Initiative / Parution / Rencontres et colloques
+# image : nom d'une image déposée dans contenu/images (facultatif ; sinon une vignette est créée).
+# à la une : oui pour l'afficher en grand sur l'accueil (la plus récente « à la une » est retenue).
+# Sous la ligne --- : le texte. ## pour un intertitre, - pour une puce, **gras**, *italique*,
+# [texte du lien](adresse). Un lien seul sur sa ligne devient un bouton ; une adresse YouTube seule devient une vidéo.
+titre: Le titre de l'actualité
+date: 15/01/2027
+type: Actualité de l'Espace éthique
+chapo: Une ou deux phrases de présentation, affichées sous le titre et dans la liste des actualités.
+image: nom-du-fichier.jpg
+à la une: non
+---
+Le texte de l'actualité. Les paragraphes sont séparés par une ligne vide.
+
+## Un intertitre
+
+Un mot en **gras**, un mot en *italique*, un [lien vers une page](https://www.exemple.fr).
+
+- une puce
+- une autre puce
+
+[Télécharger le programme (PDF)](sites/default/files/programme.pdf)
+
+https://www.youtube.com/watch?v=XXXXXXXXXXX

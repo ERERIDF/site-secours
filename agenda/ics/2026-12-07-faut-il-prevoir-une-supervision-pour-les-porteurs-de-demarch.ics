@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Espace ethique Ile-de-France//Agenda//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-07-faut-il-prevoir-une-supervision-pour-les-porteurs-de-demarch
+ @espace-ethique.org
+DTSTAMP:20261207T101133Z
+DTSTART;TZID=Europe/Paris:20261207T120000
+DTEND;TZID=Europe/Paris:20261207T130000
+SUMMARY:Faut-il prévoir une « supervision » pour les porteurs de démarc
+ hes éthiques ? Si oui\, comment ?
+LOCATION:en ligne
+DESCRIPTION:Atelier de l'Observatoire - Espace éthique Île-de-France. htt
+ ps://evenium.events/2026-27atelier2
+URL:https://evenium.events/2026-27atelier2
+END:VEVENT
+END:VCALENDAR
