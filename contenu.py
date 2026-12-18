@@ -160,6 +160,7 @@ if os.path.exists(fa):
             e = dict(debut=date_fr(ch['date']).isoformat(), type=ch.get('type', ''), titre=ch['titre'],
                      infos=ch.get('infos', ''), lien=ch.get('lien', 'agenda'), action=ch.get('bouton', 'En savoir plus'))
             if ch.get('fin'): e['fin'] = date_fr(ch['fin']).isoformat()
+            if ch.get('article'): e['article'] = ch['article']
             E.append(e)
         except Exception as x:
             alerte(fa, f'rendez-vous n°{i + 1} ignoré (date ou titre manquant ou illisible : {x})')

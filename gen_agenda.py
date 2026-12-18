@@ -74,6 +74,7 @@ for e in E:
         f'<li class="rdv" data-fin="{e.get("fin", e["debut"])}">{pastille(e)}<div><small>{esc(e["type"])}</small>'
         f'<b>{esc(e["titre"])}</b><span class="quand">{date_longue(e)} · {esc(e["infos"])}</span>'
         f'<span class="rdv-act"><a class="btn" {a_attrs(e["lien"])}>{esc(e["action"])}</a>'
+        + (f'<a class="btn btn-art" href="{esc(e["article"])}">Lire l\'article</a>' if e.get("article") and e["article"] != e["lien"] else '') +
         f'<a class="btn-ics" href="{e["ics"]}" download>Ajouter à mon agenda</a></span></div></li>')
 if mois_cour: blocs.append('</ul></section>')
 meta = dict(paths=['agenda'], title='Agenda', onglet='Agenda', active='actualites',
@@ -85,7 +86,7 @@ open(os.path.join(ROOT, '_src', 'agenda.html'), 'w', encoding='utf-8').write(pag
 
 # Bandeau de l'accueil (les 6 premiers ; le navigateur n'affiche que les 3 prochains)
 items = ''.join(
-    f'<li class="rdv" data-fin="{e.get("fin", e["debut"])}"><a {a_attrs(e["lien"])}>{pastille(e)}<span class="rdv-txt"><small>{esc(e["type"])}</small>'
+    f'<li class="rdv" data-fin="{e.get("fin", e["debut"])}"><a {a_attrs(e.get("article") or e["lien"])}>{pastille(e)}<span class="rdv-txt"><small>{esc(e["type"])}</small>'
     f'<b>{esc(e["titre"])}</b><span class="quand">{esc(e["infos"])}</span></span></a></li>' for e in E[:6])
 bandeau = ('<!--agenda--><section class="prochains" aria-labelledby="titre-agenda"><div class="wrap">'
            '<h2 id="titre-agenda">Prochains rendez&#8209;vous</h2>'
