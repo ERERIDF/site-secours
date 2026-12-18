@@ -2,6 +2,8 @@
 # date : JJ/MM/AAAA (et « fin » pour un événement sur plusieurs jours, facultatif)
 # lien : adresse d'une page du site (ex. actualites/les-series-debats) ou adresse web complète
 # bouton : texte du bouton (facultatif, « En savoir plus » par défaut)
+# article : adresse de l'actualité liée (ex. actualites/les-series-debats), facultatif ; ajoute un bouton « Lire l'article »
+#           et sert de lien dans le bandeau de l'accueil.
 # Les rendez-vous passés disparaissent seuls du site le lendemain.
 
 date: 07/12/2026
@@ -9,6 +11,7 @@ type: Atelier de l'Observatoire
 titre: Faut-il prévoir une « supervision » pour les porteurs de démarches éthiques ? Si oui, comment ?
 infos: 12h-13h · en ligne
 lien: https://evenium.events/2026-27atelier2
+article: actualites/les-ateliers-du-reseau-des-structures-ethiques-20262027
 bouton: S'inscrire
 
 date: 07/12/2026
@@ -23,6 +26,7 @@ type: Atelier de l'Observatoire
 titre: Quelle forme peut prendre une démarche éthique inter-établissement ?
 infos: 12h-13h · en ligne
 lien: https://evenium.events/2026-27atelier3
+article: actualites/les-ateliers-du-reseau-des-structures-ethiques-20262027
 bouton: S'inscrire
 
 date: 15/01/2027
@@ -37,6 +41,7 @@ type: Journée d'étude
 titre: Bien consommer ? Enjeux éthiques de l'usage des drogues et des substances
 infos: 9h-17h · Campus Condorcet, Aubervilliers
 lien: https://evenium.events/bienconsommer
+article: actualites/bien-consommer-enjeux-ethiques-usage-drogues-substances
 bouton: S'inscrire
 
 date: 22/02/2027
@@ -44,6 +49,7 @@ type: Atelier de l'Observatoire
 titre: Rencontrer les personnes dont la situation va être discutée : quel cadre ? Quels points à aborder ? Quels points de vigilance ?
 infos: 12h-13h · en ligne
 lien: https://evenium.events/2026-27atelier4
+article: actualites/les-ateliers-du-reseau-des-structures-ethiques-20262027
 bouton: S'inscrire
 
 date: 22/03/2027
@@ -51,6 +57,7 @@ type: Atelier de l'Observatoire
 titre: Avant la délibération éthique, quelles conditions pour l'émergence du questionnement éthique ?
 infos: 12h-13h · en ligne
 lien: https://evenium.events/2026-27atelier5
+article: actualites/les-ateliers-du-reseau-des-structures-ethiques-20262027
 bouton: S'inscrire
 
 date: 19/04/2027
@@ -58,6 +65,7 @@ type: Atelier de l'Observatoire
 titre: Mobiliser les « 4 boîtes de l'éthique clinique » pour le médico-social
 infos: 12h-13h · en ligne
 lien: https://evenium.events/2026-27atelier6
+article: actualites/les-ateliers-du-reseau-des-structures-ethiques-20262027
 bouton: S'inscrire
 
 date: 24/05/2027
@@ -65,6 +73,7 @@ type: Atelier de l'Observatoire
 titre: Loi sur la fin de vie du point de vue des instances éthiques confrontées à des demandes d'aide à mourir
 infos: 12h-13h · en ligne
 lien: https://evenium.events/2026-27atelier7
+article: actualites/les-ateliers-du-reseau-des-structures-ethiques-20262027
 bouton: S'inscrire
 
 date: 10/06/2027
