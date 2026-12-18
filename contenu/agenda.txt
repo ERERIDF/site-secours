@@ -32,6 +32,13 @@ infos: Hôpital Robert Debré
 lien: actualites/les-series-debats
 bouton: En savoir plus
 
+date: 02/02/2027
+type: Journée d'étude
+titre: Bien consommer ? Enjeux éthiques de l'usage des drogues et des substances
+infos: 9h-17h · Campus Condorcet, Aubervilliers
+lien: https://evenium.events/bienconsommer
+bouton: S'inscrire
+
 date: 22/02/2027
 type: Atelier de l'Observatoire
 titre: Rencontrer les personnes dont la situation va être discutée : quel cadre ? Quels points à aborder ? Quels points de vigilance ?
